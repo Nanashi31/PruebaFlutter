@@ -14,6 +14,17 @@ dependencies:
 
   english_words: ^4.0.0
   provider: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"           # Nombre del recurso que generará
+  image_path: "assets/duo.jpg" # Ruta al PNG/JPG cuadrado de tu icono
+  # Opcional iOS:
+  ios: true
+  remove_alpha_ios: true
+  # Opcional Android adaptive:
+  adaptive_icon_background: "#FFFFFF" # o una imagen
+  adaptive_icon_foreground: "assets/duo.jpg"
 
 dev_dependencies:
   flutter_test:
